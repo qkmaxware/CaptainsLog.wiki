@@ -9,6 +9,9 @@ You'll see your character name and rank along the top. Below that is a few actio
 
 ![Your Adventure](https://github.com/qkmaxware/CaptainsLog/blob/root/Screenshots/Your_Adventure.png?raw=true)
 
+## Actions bar
+The actions bar is located just under the character's name and rank on the **Your Adventure** screen. This area contains utilities for playing Captain's Log. To read more about the actions bar [here](https://github.com/qkmaxware/CaptainsLog/wiki/Actions-Bar).
+
 # Vessels
 Contains a list of all vessels that you have created. While vessel usually means a starship, it can also mean starbase or space station if your game requires that. Filters can be applied using the filter box to limit what ships show up. By default, no filters are applied and all created vessels show up.
 
