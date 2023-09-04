@@ -17,7 +17,7 @@ The current mission is the mission that is currently assigned to you (if you hav
 ### Progress tracker
 The progress tracker is split into 3 acts, the opening act, the rising action act, and the resolution act. Each act can have a total of 5 scenes. This is reminiscent of the progress tracker provided in the Captain's Log book. Scenes are represented by Starfleet deltas with numbers inside. 
 
-Tap <img src="https://raw.githubusercontent.com/qkmaxware/CaptainsLog/root/wwwroot/ui/tap.svg?raw=true" style="height: 1em;"> the delta to change the scene's status.
+Tap <img src="https://raw.githubusercontent.com/qkmaxware/CaptainsLog/root/wwwroot/ui/tap.svg?raw=true" height=24> the delta to change the scene's status.
 
 <table>
 <thead><th>Not done</th><th>Completed, could be better</th><th>Completed, perfectly done</th></thead>
