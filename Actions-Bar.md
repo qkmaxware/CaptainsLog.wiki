@@ -4,7 +4,7 @@ The actions bar is located just under the character's name and rank on the **You
 The mission tool allows you to randomly generate missions, keep track of mission progress, and view completed missions. 
 
 ## Current Mission
-The current mission is the mission that is currently assigned to you (if you have one). 
+The current mission is the mission that is currently assigned to you (if you have one). If you do not have a current mission, you will be prompted to "Contact HQ". This will randomly generate you a new mission. If you do have a mission you will see a screen with the mission information as it was generated as well as a progress tracker (reminiscent of the one provided in the Captain's Log book) to keep track of how far along your mission you are and how successful you've been. 
 
 <table>
 <thead><th>No current mission</th><th>Current mission</th></thead>
@@ -13,6 +13,9 @@ The current mission is the mission that is currently assigned to you (if you hav
 <td><img src="https://github.com/qkmaxware/CaptainsLog/blob/root/Screenshots/Missions.Current.png?raw=true"></td>
 </tr>
 </table>
+
+### Progress tracker
+The progress tracker is split into 3 acts, the opening act, the rising action act, and the resolution act. Each act can have a total of 5 scenes. This is reminiscent of the progress tracker provided in the Captain's Log book. Scenes are represented by Starfleet deltas with numbers inside. 
 
 # Log
 
